@@ -1,5 +1,6 @@
-In tbdi you can select different installgroups.
-In the following you find a list with all groups with the programs that come along with:
+**In tbdi you can select different installgroups.**
+
+**In the following you find a list with all groups with the programs that come along with.**
 
 ### archives
 - rar
